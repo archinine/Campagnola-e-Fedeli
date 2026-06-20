@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="it" id="html-root">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="meta-title">Privacy & Cookie Policy — Campagnola e Fedeli srl</title>
+  <meta name="description" content="Informativa sulla privacy e l'uso dei cookie di campagnolaefedeli.com">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://www.campagnolaefedeli.com/privacy.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:  #080808;
+      --dark:   #111111;
+      --dark2:  #1A1A1A;
+      --gold:   #C8A96E;
+      --gold2:  #E8CB90;
+      --white:  #F5F0E8;
+      --muted:  #9A9285;
+      --border: rgba(200,169,110,0.18);
+      --ff-serif: 'Cormorant Garamond', Georgia, serif;
+      --ff-sans:  'Inter', system-ui, sans-serif;
+    }
+
+    /* ── LIGHT MODE ── */
+    body.light {
+      --black:  #F8F5F0;
+      --dark:   #EDEAE3;
+      --dark2:  #E3DDD5;
+      --dark3:  #D8D1C8;
+      --gold:   #9A7030;
+      --gold2:  #B48830;
+      --white:  #1A1410;
+      --muted:  #706860;
+      --border: rgba(140,100,40,0.22);
+    }
+    body.light nav { background: rgba(248,245,240,0.98); }
+    body.light .info-box { background: var(--dark2); }
+
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: var(--ff-sans);
+      font-weight: 300;
+      line-height: 1.7;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    /* Language: block-level toggle for full sections */
+    .lang-section { display: none; }
+    body.lang-it .lang-section.it,
+    body.lang-en .lang-section.en { display: block; }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 1.2rem 2rem;
+      background: rgba(8,8,8,0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      transition: background 0.3s;
+    }
+    .nav-logo {
+      font-family: var(--ff-serif);
+      font-size: 1.05rem; font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--white);
+      text-decoration: none;
+    }
+    .nav-logo span { color: var(--gold); }
+    .nav-right { display: flex; align-items: center; gap: 1.2rem; }
+    .nav-back {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      font-size: 0.73rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--muted); text-decoration: none; transition: color 0.2s;
+    }
+    .nav-back:hover { color: var(--gold); }
+    .lang-toggle {
+      display: flex; align-items: center; gap: 0.4rem;
+      background: none; border: 1px solid var(--border);
+      padding: 0.28rem 0.75rem; transition: border-color 0.2s;
+    }
+    .lang-toggle:hover { border-color: var(--gold); }
+    .lang-btn {
+      font-family: var(--ff-sans); font-size: 0.7rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      background: none; border: none; cursor: pointer;
+      padding: 0 0.3rem; color: var(--muted); transition: color 0.2s;
+    }
+    .lang-btn.active { color: var(--gold); }
+    .lang-sep { color: var(--border); font-size: 0.7rem; }
+
+    /* THEME TOGGLE */
+    .theme-toggle {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 30px; height: 30px;
+      background: none; border: 1px solid var(--border); border-radius: 2px;
+      cursor: pointer; color: var(--muted); padding: 0;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .theme-toggle:hover { border-color: var(--gold); color: var(--gold); }
+    .theme-toggle .icon-moon { display: none; }
+    .theme-toggle .icon-sun  { display: block; }
+    body.light .theme-toggle .icon-sun  { display: none; }
+    body.light .theme-toggle .icon-moon { display: block; }
+
+    /* PAGE HEADER */
+    .page-header {
+      padding: 9rem 0 4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 3rem;
+    }
+    .page-eyebrow {
+      font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 1rem;
+    }
+    .page-title {
+      font-family: var(--ff-serif);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 300; line-height: 1.15;
+    }
+    .page-meta {
+      font-size: 0.78rem; color: var(--muted); margin-top: 1.2rem;
+    }
+
+    /* CONTENT */
+    .content-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 4rem 3rem 8rem;
+    }
+
+    .policy-section { margin-bottom: 3.5rem; }
+
+    .policy-section h2 {
+      font-family: var(--ff-serif);
+      font-size: 1.45rem; font-weight: 400;
+      color: var(--white);
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .policy-section h3 {
+      font-size: 0.72rem; font-weight: 500;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--gold); margin: 2rem 0 0.7rem;
+    }
+    .policy-section p {
+      font-size: 0.92rem; color: rgba(245,240,232,0.72);
+      margin-bottom: 1rem; line-height: 1.85;
+    }
+    body.light .policy-section p { color: rgba(26,20,16,0.72); }
+    .policy-section p strong { color: var(--white); font-weight: 500; }
+    body.light .policy-section p strong { color: var(--white); }
+    .policy-section a {
+      color: var(--gold); text-decoration: none;
+      border-bottom: 1px solid rgba(200,169,110,0.3);
+      transition: border-color 0.2s;
+    }
+    body.light .policy-section a {
+      border-bottom-color: rgba(154,112,48,0.3);
+    }
+    .policy-section a:hover { border-color: var(--gold); }
+
+    .info-box {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      padding: 1.4rem 1.8rem;
+      margin: 1.5rem 0 1.2rem;
+    }
+    .info-box p { margin-bottom: 0.35rem; font-size: 0.9rem; }
+    .info-box p:last-child { margin-bottom: 0; }
+
+    .policy-meta {
+      font-size: 0.78rem; color: var(--muted);
+      margin-top: 1.5rem; font-style: italic;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--black);
+      border-top: 1px solid var(--border);
+      padding: 2rem 3rem;
+      display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 1rem;
+      transition: background 0.3s;
+    }
+    footer p { font-size: 0.74rem; color: var(--muted); }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--white); }
+    .footer-right { display: flex; align-items: center; gap: 1rem; }
+
+    @media (max-width: 640px) {
+      .page-header-inner { padding: 0 1.4rem; }
+      .content-wrap { padding: 3rem 1.4rem 5rem; }
+      footer { padding: 1.5rem 1.4rem; }
+      nav { padding: 1rem 1.4rem; }
+    }
+  </style>
+</head>
+
+<body class="lang-it">
+
+<nav>
+  <a href="campagnolaefedeli-redesign.html" class="nav-logo">Campagnola<span> &</span> Fedeli</a>
+  <div class="nav-right">
+    <a href="campagnolaefedeli-redesign.html" class="nav-back">
+      <svg width="13" height="10" viewBox="0 0 14 10" fill="none"><path d="M13 5H1M6 1L2 5l4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="lang-section it" style="display:inline;">Torna al sito</span>
+      <span class="lang-section en" style="display:none;">Back to site</span>
+    </a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btn-it" onclick="setLang('it')">IT</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode">
+      <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4"/>
+        <line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/>
+        <line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>
+        <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"/><line x1="16.95" y1="16.95" x2="19.07" y2="19.07"/>
+        <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"/><line x1="16.95" y1="7.05" x2="19.07" y2="4.93"/>
+      </svg>
+      <svg class="icon-moon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+      </svg>
+    </button>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="page-header-inner">
+    <p class="page-eyebrow lang-section it">Informativa legale</p>
+    <p class="page-eyebrow lang-section en">Legal notice</p>
+    <h1 class="page-title">Privacy &amp; Cookie Policy</h1>
+    <p class="page-meta lang-section it">Campagnola e Fedeli srl — www.campagnolaefedeli.com — Ultimo aggiornamento: 09/06/2015</p>
+    <p class="page-meta lang-section en">Campagnola e Fedeli srl — www.campagnolaefedeli.com — Last updated: 09/06/2015</p>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div class="content-wrap">
+
+  <!-- ══ ITALIAN ══ -->
+  <div class="lang-section it">
+
+    <div class="policy-section">
+      <h2>Privacy Policy e Cookies di www.campagnolaefedeli.com</h2>
+      <p>Questa Applicazione raccoglie alcuni Dati Personali dei propri Utenti.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Il Titolare del Trattamento</h2>
+      <div class="info-box">
+        <p><strong>Campagnola e Fedeli srl</strong></p>
+        <p>Via dell'Artigianato, 10 — 37024 Negrar (Verona)</p>
+        <p>Tel: <a href="tel:+390457502300">+39 045 7502300</a></p>
+        <p>Email: <a href="mailto:info@campagnolaefedeli.com">info@campagnolaefedeli.com</a></p>
+      </div>
+    </div>
+
+    <div class="policy-section">
+      <h2>Tipologie di Dati Raccolti</h2>
+      <p>Fra i Dati Personali raccolti da questa Applicazione, in modo autonomo o tramite terze parti, ci sono: <strong>Cookie</strong> e <strong>Dati di utilizzo</strong>. Altri Dati Personali raccolti potrebbero essere indicati in altre sezioni di questa privacy policy o mediante testi informativi visualizzati contestualmente alla raccolta dei Dati stessi.</p>
+      <p>I Dati Personali possono essere inseriti volontariamente dall'Utente, oppure raccolti in modo automatico durante l'uso di questa Applicazione.</p>
+      <p>L'eventuale utilizzo di Cookie — o di altri strumenti di tracciamento — da parte di questa Applicazione o dei titolari dei servizi terzi utilizzati da questa Applicazione, ove non diversamente precisato, ha la finalità di identificare l'Utente e registrare le relative preferenze per finalità strettamente legate all'erogazione del servizio richiesto dall'Utente.</p>
+      <p>Il mancato conferimento da parte dell'Utente di alcuni Dati Personali potrebbe impedire a questa Applicazione di erogare i propri servizi.</p>
+      <p>L'Utente si assume la responsabilità dei Dati Personali di terzi pubblicati o condivisi mediante questa Applicazione e garantisce di avere il diritto di comunicarli o diffonderli, liberando il Titolare da qualsiasi responsabilità verso terzi.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Modalità e Luogo del Trattamento dei Dati Raccolti</h2>
+      <h3>Modalità di trattamento</h3>
+      <p>Il Titolare tratta i Dati Personali degli Utenti adottando le opportune misure di sicurezza volte ad impedire l'accesso, la divulgazione, la modifica o la distruzione non autorizzate dei Dati Personali.</p>
+      <p>Il trattamento viene effettuato mediante strumenti informatici e/o telematici, con modalità organizzative e con logiche strettamente correlate alle finalità indicate. Oltre al Titolare, in alcuni casi, potrebbero avere accesso ai Dati categorie di incaricati coinvolti nell'organizzazione del sito (personale amministrativo, commerciale, marketing, legali, amministratori di sistema) ovvero soggetti esterni (come fornitori di servizi tecnici terzi, corrieri postali, hosting provider, società informatiche, agenzie di comunicazione) nominati anche, se necessario, Responsabili del Trattamento da parte del Titolare. L'elenco aggiornato dei Responsabili potrà sempre essere richiesto al Titolare del Trattamento.</p>
+      <h3>Luogo</h3>
+      <p>I Dati sono trattati presso le sedi operative del Titolare ed in ogni altro luogo in cui le parti coinvolte nel trattamento siano localizzate. Per ulteriori informazioni, contatta il Titolare.</p>
+      <h3>Tempi</h3>
+      <p>I Dati sono trattati per il tempo necessario allo svolgimento del servizio richiesto dall'Utente, o richiesto dalle finalità descritte in questo documento, e l'Utente può sempre chiedere l'interruzione del Trattamento o la cancellazione dei Dati.</p>
+      <h3>Finalità del Trattamento dei Dati raccolti</h3>
+      <p>I Dati dell'Utente sono raccolti per consentire al Titolare di fornire i propri servizi, così come per le seguenti finalità: Visualizzazione di contenuti da piattaforme esterne e Statistica. Le tipologie di Dati Personali utilizzati per ciascuna finalità sono indicati nelle sezioni specifiche di questo documento.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Dettagli sul Trattamento dei Dati Personali</h2>
+      <p>Dati Personali sono raccolti per le seguenti finalità ed utilizzando i seguenti servizi:</p>
+      <h3>Cookie Tecnici</h3>
+      <p>Nessun dato personale degli utenti viene in proposito acquisito dal sito. Non viene fatto uso di cookies per la trasmissione di informazioni di carattere personale, né vengono utilizzati cookies persistenti di alcun tipo, ovvero sistemi per il tracciamento degli utenti.</p>
+      <p>L'uso di cookies di sessione (che non vengono memorizzati in modo persistente sul computer dell'utente e svaniscono con la chiusura del browser) è strettamente limitato alla trasmissione di identificativi di sessione (costituiti da numeri casuali generati dal server) necessari per consentire l'esplorazione sicura ed efficiente del sito.</p>
+      <p>I cookies di sessione utilizzati in questo sito evitano il ricorso ad altre tecniche informatiche potenzialmente pregiudizievoli per la riservatezza della navigazione degli utenti e non consentono l'acquisizione di dati personali identificativi dell'utente.</p>
+      <h3>Visualizzazione di Contenuti da Piattaforme Esterne</h3>
+      <p>Questi servizi permettono di visualizzare all'interno dell'Applicazione contenuti ospitati su piattaforme esterne direttamente dalle pagine dell'applicazione e di interagire con essi. Nel caso in cui sia installato un servizio di questo tipo, è possibile che, anche nel caso gli Utenti non utilizzino il servizio, lo stesso raccolga dati di traffico relativi alle pagine in cui è installato.</p>
+      <p><strong>Google Fonts (Google Inc.)</strong> — Servizio di visualizzazione di stili di carattere gestito da Google Inc. Dati personali raccolti: Cookie e Dati di utilizzo. Privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Impostazioni del Browser</h2>
+      <p>La funzione Guida presente nella maggior parte dei browser indica come impedire l'accettazione di nuovi cookie da parte del browser, come visualizzare una notifica in caso di ricezione di un nuovo cookie e come disabilitare del tutto i cookie. Inoltre, è possibile disattivare o eliminare dati simili utilizzati dai componenti aggiuntivi del browser modificando le impostazioni dei componenti aggiuntivi o visitando il sito Web del relativo produttore.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Ulteriori Informazioni sul Trattamento</h2>
+      <h3>Difesa in giudizio</h3>
+      <p>I Dati Personali dell'Utente possono essere utilizzati per la difesa da parte del Titolare in giudizio o nelle fasi propedeutiche alla sua eventuale instaurazione, da abusi nell'utilizzo della stessa o dei servizi connessi da parte dell'Utente. L'Utente dichiara di essere consapevole che il Titolare potrebbe essere richiesto di rivelare i Dati su richiesta delle pubbliche autorità.</p>
+      <h3>Informative specifiche</h3>
+      <p>Su richiesta dell'Utente, in aggiunta alle informazioni contenute in questa privacy policy, questa Applicazione potrebbe fornire all'Utente delle informative aggiuntive e contestuali riguardanti servizi specifici, o la raccolta ed il trattamento di Dati Personali.</p>
+      <h3>Log di sistema e manutenzione</h3>
+      <p>Per necessità legate al funzionamento ed alla manutenzione, questa Applicazione e gli eventuali servizi terzi da essa utilizzati potrebbero raccogliere Log di sistema, ossia file che registrano le interazioni e che possono contenere anche Dati Personali, quali l'indirizzo IP Utente.</p>
+      <h3>Informazioni non contenute in questa policy</h3>
+      <p>Maggiori informazioni in relazione al trattamento dei Dati Personali potranno essere richieste in qualsiasi momento al Titolare del Trattamento utilizzando le informazioni di contatto.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Diritti degli Utenti</h2>
+      <p>I soggetti cui si riferiscono i Dati Personali hanno il diritto in qualunque momento di ottenere la conferma dell'esistenza o meno degli stessi presso il Titolare del Trattamento, di conoscerne il contenuto e l'origine, di verificarne l'esattezza o chiederne l'integrazione, la cancellazione, l'aggiornamento, la rettifica, la trasformazione in forma anonima o il blocco dei Dati Personali trattati in violazione di legge, nonché di opporsi in ogni caso, per motivi legittimi, al loro trattamento.</p>
+      <p>Le richieste vanno rivolte al Titolare del Trattamento: <a href="mailto:info@campagnolaefedeli.com">info@campagnolaefedeli.com</a></p>
+      <p>Questa Applicazione non supporta le richieste "Do Not Track". Per conoscere se gli eventuali servizi di terze parti utilizzati le supportano, consulta le loro privacy policy.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Modifiche a questa Privacy Policy</h2>
+      <p>Il Titolare del Trattamento si riserva il diritto di apportare modifiche alla presente privacy policy in qualunque momento dandone pubblicità agli Utenti su questa pagina. Nel caso di mancata accettazione delle modifiche apportate alla presente privacy policy, l'Utente è tenuto a cessare l'utilizzo di questa Applicazione e può richiedere al Titolare del Trattamento di rimuovere i propri Dati Personali. Salvo quanto diversamente specificato, la precedente privacy policy continuerà ad applicarsi ai Dati Personali sino a quel momento raccolti.</p>
+      <p class="policy-meta">Ultimo aggiornamento: 09/06/2015</p>
+    </div>
+
+  </div><!-- /lang-section it -->
+
+  <!-- ══ ENGLISH ══ -->
+  <div class="lang-section en">
+
+    <div class="policy-section">
+      <h2>Privacy Policy and Cookies for www.campagnolaefedeli.com</h2>
+      <p>This Application collects certain Personal Data of its Users.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Data Controller</h2>
+      <div class="info-box">
+        <p><strong>Campagnola e Fedeli srl</strong></p>
+        <p>Via dell'Artigianato, 10 — 37024 Negrar (Verona), Italy</p>
+        <p>Tel: <a href="tel:+390457502300">+39 045 7502300</a></p>
+        <p>Email: <a href="mailto:info@campagnolaefedeli.com">info@campagnolaefedeli.com</a></p>
+      </div>
+    </div>
+
+    <div class="policy-section">
+      <h2>Types of Data Collected</h2>
+      <p>Among the Personal Data collected by this Application, either independently or through third parties, are: <strong>Cookies</strong> and <strong>Usage Data</strong>. Other Personal Data collected may be described in other sections of this privacy policy or by contextual information text displayed at the time of data collection.</p>
+      <p>Personal Data may be freely provided by the User, or collected automatically during the use of this Application.</p>
+      <p>Any use of Cookies — or other tracking tools — by this Application or by the owners of third-party services used by this Application, unless stated otherwise, serves to identify Users and remember their preferences for purposes strictly related to the provision of the service requested by the User.</p>
+      <p>Failure to provide certain Personal Data may make it impossible for this Application to provide its services.</p>
+      <p>Users are responsible for any Personal Data of third parties published or shared through this Application and confirm they have the right to share it, relieving the Data Controller of any liability towards third parties.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Methods and Place of Data Processing</h2>
+      <h3>Methods of processing</h3>
+      <p>The Data Controller processes Personal Data of Users using appropriate security measures to prevent unauthorised access, disclosure, modification, or destruction of Personal Data.</p>
+      <p>Processing is carried out using IT and/or telematic tools, with organisational procedures and logic strictly related to the stated purposes. In addition to the Data Controller, certain categories of persons involved in the organisation of this site (administrative, commercial, marketing, legal, system administrators) or external parties (such as third-party technical service providers, postal couriers, hosting providers, IT companies, communications agencies) may have access to the Data and may be designated as Data Processors by the Data Controller. An updated list of Processors may be requested from the Data Controller at any time.</p>
+      <h3>Place</h3>
+      <p>Data is processed at the Data Controller's operating offices and at any other location where the parties involved in processing are situated. For further information, please contact the Data Controller.</p>
+      <h3>Retention period</h3>
+      <p>Data is retained for the time necessary to provide the service requested by the User, or as described in this document. Users may at any time request that processing be stopped or that their Data be deleted.</p>
+      <h3>Purposes of processing</h3>
+      <p>User Data is collected to allow the Data Controller to provide its services, and for the following purposes: displaying content from external platforms and analytics. The types of Personal Data used for each purpose are set out in the relevant sections of this document.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Details on the Processing of Personal Data</h2>
+      <p>Personal Data is collected for the following purposes using the following services:</p>
+      <h3>Technical Cookies</h3>
+      <p>No personal data of users is acquired by this site through technical cookies. No cookies are used for transmitting information of a personal nature, nor are persistent cookies of any kind used, nor tracking systems for users.</p>
+      <p>Session cookies (which are not permanently stored on the user's device and disappear when the browser is closed) are used solely to transmit session identifiers (consisting of random numbers generated by the server) necessary for safe and efficient browsing.</p>
+      <p>The session cookies used by this site avoid other IT techniques that could prejudice users' privacy and do not allow acquisition of personally identifying data about the user.</p>
+      <h3>Display of Content from External Platforms</h3>
+      <p>These services allow the display within this Application of content hosted on external platforms, and interaction with it. Where such a service is installed, it may collect traffic data for the pages on which it is installed, even when users do not actively use the service.</p>
+      <p><strong>Google Fonts (Google Inc.)</strong> — A typeface display service managed by Google Inc. Personal data collected: Cookies and Usage Data. Privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Browser Settings</h2>
+      <p>The Help function in most browsers explains how to prevent your browser from accepting new cookies, how to receive a notification when a new cookie is set, and how to disable cookies altogether. You can also disable or delete similar data used by browser add-ons, such as Flash cookies, by changing the add-on's settings or by visiting the manufacturer's website.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Additional Information on Data Processing</h2>
+      <h3>Legal proceedings</h3>
+      <p>The Data Controller may use User Personal Data for legal defence purposes or in advance of potential legal proceedings arising from misuse of this Application or related services by the User. Users acknowledge that the Data Controller may be required to disclose Data upon request from public authorities.</p>
+      <h3>Specific disclosures</h3>
+      <p>At the User's request, and in addition to the information in this privacy policy, this Application may provide additional contextual information regarding specific services or the collection and processing of Personal Data.</p>
+      <h3>System logs and maintenance</h3>
+      <p>For operational and maintenance purposes, this Application and any third-party services it uses may collect system logs — files recording interactions that may include Personal Data such as the User's IP address.</p>
+      <h3>Information not contained in this policy</h3>
+      <p>Further information on the processing of Personal Data may be requested at any time from the Data Controller using the contact details provided above.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>User Rights</h2>
+      <p>Data subjects have the right at any time to obtain confirmation of the existence of their Personal Data, to know its content and origin, to verify its accuracy, and to request completion, deletion, updating, rectification, anonymisation, or blocking of Personal Data processed in violation of the law. They also have the right to object, for legitimate reasons, to its processing.</p>
+      <p>Requests should be directed to the Data Controller at: <a href="mailto:info@campagnolaefedeli.com">info@campagnolaefedeli.com</a></p>
+      <p>This Application does not support "Do Not Track" requests. To find out whether third-party services used by this Application support them, please consult their respective privacy policies.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Changes to this Privacy Policy</h2>
+      <p>The Data Controller reserves the right to amend this privacy policy at any time by notifying Users on this page. If Users do not accept the changes made, they must cease using this Application and may request the Data Controller to delete their Personal Data. Unless otherwise specified, the previous version of this privacy policy will continue to apply to Personal Data collected up to that point.</p>
+      <p class="policy-meta">Last updated: 09/06/2015</p>
+    </div>
+
+  </div><!-- /lang-section en -->
+
+</div><!-- /content-wrap -->
+
+<footer>
+  <p>© 2025 Campagnola e Fedeli srl — Via dell'Artigianato, 10 · 37024 Negrar (VR) · P.IVA 02749770232</p>
+  <div class="footer-right">
+    <a href="campagnolaefedeli-redesign.html" class="lang-section it" style="font-size:0.74rem;color:var(--muted);text-decoration:none;">← Torna al sito</a>
+    <a href="campagnolaefedeli-redesign.html" class="lang-section en" style="font-size:0.74rem;color:var(--muted);text-decoration:none;">← Back to site</a>
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode">
+      <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4"/>
+        <line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/>
+        <line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>
+        <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"/><line x1="16.95" y1="16.95" x2="19.07" y2="19.07"/>
+        <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"/><line x1="16.95" y1="7.05" x2="19.07" y2="4.93"/>
+      </svg>
+      <svg class="icon-moon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+      </svg>
+    </button>
+  </div>
+</footer>
+
+<script>
+  // ── Theme ──
+  function toggleTheme() {
+    const isLight = document.body.classList.toggle('light');
+    localStorage.setItem('cef-theme', isLight ? 'light' : 'dark');
+  }
+  if (localStorage.getItem('cef-theme') === 'light') document.body.classList.add('light');
+
+  // ── Language ──
+  function setLang(lang) {
+    document.body.className = document.body.className
+      .replace(/\blang-\w+\b/, '').trim() + ' lang-' + lang;
+    // Restore light class if set
+    if (localStorage.getItem('cef-theme') === 'light') document.body.classList.add('light');
+    document.getElementById('btn-it').classList.toggle('active', lang === 'it');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('html-root').lang = lang;
+    // Inline nav back spans need special handling since they use display:inline
+    document.querySelectorAll('.nav-back .lang-section').forEach(el => {
+      el.style.display = el.classList.contains(lang) ? 'inline' : 'none';
+    });
+    localStorage.setItem('cef-lang', lang);
+  }
+  const savedLang = localStorage.getItem('cef-lang');
+  if (savedLang === 'en') setLang('en');
+</script>
+
+</body>
+</html>
